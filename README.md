@@ -12,7 +12,15 @@
 - HTML
 - CSS
 - Machine Learning
-- Deep Learning (Beginner)
+- Deep Learning
+- FastAPI
+- Convolutional Neural Networks (CNN)
+- PyTorch
+- Computer Vision
+- OpenCV
+- Recurrent Neural Networks (RNN)
+- Natural Language Processing (NLP)
+- Transformers
 
 ---
 
