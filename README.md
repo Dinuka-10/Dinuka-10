@@ -21,6 +21,8 @@
 - Recurrent Neural Networks (RNN)
 - Natural Language Processing (NLP)
 - Transformers
+- Long Short-term Memory (LSTM)
+- Gated Recurrent Units (GRU)
 
 ---
 
